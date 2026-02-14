@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+}
+
+.header h1 {
+  font-size: 2.3rem;
+}
+
+.header p {
+  margin-top: 8px;
+  opacity: 0.9;
+}
+
+/* Wrapper */
+.wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  display: grid;
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Card */
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  background: #334155;
+}
+
+.card h2 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  background: #22d3ee;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #38bdf8;
+}
+
+/* List */
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+  color: #cbd5f5;
+}
